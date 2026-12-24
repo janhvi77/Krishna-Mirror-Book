@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Comic+Neue:wght@400;700&display=swap');
+body {
+    font-family: 'Comic Neue', cursive;
+    background-color: #fff3e4;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Baloo 2', cursive;
+}
+
+:root {
+    --cream: #FFF3E4;
+    --peach: #FFE8D0;
+    --beige: #F8DDB8;
+    --peacock-blue: #003B50;
+    --gold: #D99A36;
+    --dark-brown: #302019;
+    --light-brown: #75543B;
+    --border: #E8CBA5;
+    --green: #567C46;
+}
