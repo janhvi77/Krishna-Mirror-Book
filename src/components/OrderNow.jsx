@@ -1,5 +1,7 @@
 
+
 import React, { useState } from "react";
+import emailjs from "@emailjs/browser";
 import "./OrderNow.css";
 
 function OrderNow() {
@@ -182,26 +184,63 @@ function OrderNow() {
   // =========================
   // SUBMIT FORM
   // =========================
+const handleSubmit = async (e) => {
+  e.preventDefault();
 
-  const handleSubmit = (e) => {
-    e.preventDefault();
+  if (!validateForm()) {
+    setSubmitted(false);
+    return;
+  }
 
-    if (!validateForm()) {
-      setSubmitted(false);
-      return;
-    }
+  try {
+    const templateParams = {
+      customer_name: formData.fullName,
+      customer_email: formData.email,
+      mobile: formData.mobile,
+      whatsapp: formData.whatsapp,
+      selected_offer: formData.offer,
+      quantity: formData.offer === "3+" ? formData.quantity : formData.offer,
+      address: formData.address,
+      city: formData.city,
+      state: formData.state,
+      pincode: formData.pincode,
+      order_message: `
+        Name: ${formData.fullName}
+        Email: ${formData.email}
+        Mobile: ${formData.mobile}
+        WhatsApp: ${formData.whatsapp}
+        Offer: ${formData.offer}
+        Quantity: ${formData.quantity}
+        Address: ${formData.address}
+        City: ${formData.city}
+        State: ${formData.state}
+        PIN: ${formData.pincode}
+      `
+    };
+
+    await emailjs.send(
+      "service_k7swk6h",
+      "template_7eofhhf",
+      templateParams,
+      {
+        publicKey: "SZ8jj4aZJCjtoqFk5"
+      }
+    );
 
     setSubmitted(true);
 
-    // Scroll to confirmation message
     setTimeout(() => {
       document.getElementById("order-success")?.scrollIntoView({
         behavior: "smooth",
         block: "center"
       });
     }, 100);
-  };
 
+  } catch (error) {
+    console.error("Email sending failed:", error);
+    alert("Unable to submit your order. Please try again.");
+  }
+};
   // =========================
   // SCROLL TO ORDER FORM
   // =========================

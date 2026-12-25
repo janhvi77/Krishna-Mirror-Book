@@ -7,6 +7,7 @@ import Cards from "./components/Cards";
 import BookIntro from "./components/BookIntro";
 import BookPreview from "./components/BookPreview";
 import StoryJourney from "./components/StoryJourney";
+
 import AboutAuthor from "./components/AboutAuthor";
 import OrderNow from "./components/OrderNow";
 
