@@ -2,7 +2,7 @@ import './BookIntro.css';
 
 function BookIntro() {
   return (
-    <section className="book-intro" id="about">
+    <section className="book-intro" id="about-book">
 
       <div className="book-intro-image">
         <img src="/cover.png" alt="Krishna's Mirror Book Cover" />
@@ -29,7 +29,7 @@ function BookIntro() {
           <div>✦ Learn through Krishna's wisdom</div>
         </div>
 
-        <a href="#book-details" className="book-intro-btn">
+        <a href="#preview" className="book-intro-btn">
           Discover the Book →
         </a>
 

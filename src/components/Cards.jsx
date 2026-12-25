@@ -23,7 +23,7 @@ function Cards() {
   label: 'GROW',
   title: 'Grow With Confidence',
   description: 'Build confidence, develop positive behaviour and learn to respond to difficult situations wisely.',
-  image: '/confidence.png'
+  image: '/confidance.png'
 }
   ];
 

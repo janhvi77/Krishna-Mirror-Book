@@ -8,6 +8,7 @@ import BookIntro from "./components/BookIntro";
 import BookPreview from "./components/BookPreview";
 import StoryJourney from "./components/StoryJourney";
 import AboutAuthor from './components/AboutAuthor';
+import Contact from './components/Contact/Contact';
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
 <BookPreview/>
 <StoryJourney/>
 <AboutAuthor/>
+<Contact/>
 
 
   </div> );

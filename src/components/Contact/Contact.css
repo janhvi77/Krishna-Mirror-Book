@@ -1,0 +1,386 @@
+    /* ==============================
+   CONTACT SECTION
+================================ */
+    
+    .contact-section {
+        padding: 90px 20px 150px;
+        background: #fff7ec;
+        text-align: center;
+        overflow: visible;
+    }
+    /* ==============================
+   HEADING
+================================ */
+    
+    .contact-heading {
+        margin-bottom: 35px;
+    }
+    
+    .contact-tag {
+        color: #a77b43;
+        font-size: 20px;
+        letter-spacing: 3px;
+        font-weight: 800;
+        margin-bottom: 1cap;
+    }
+    
+    .contact-heading h2 {
+        font-family: Georgia, serif;
+        font-size: 38px;
+        color: #39291f;
+        margin: 19px 0;
+    }
+    
+    .contact-heading p {
+        color: #78695e;
+        font-size: 20px;
+        line-height: 1.7;
+    }
+    /* ==============================
+   ENVELOPE WRAPPER
+================================ */
+    
+    .envelope-wrapper {
+        position: relative;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* Space for the letter to rise */
+        padding-top: 240px;
+    }
+    /* ==============================
+   ENVELOPE
+================================ */
+    
+    .envelope {
+        position: relative;
+        width: 520px;
+        /*450px;*/
+        height: 310px;
+        /*270px;*/
+        max-width: 90vw;
+        background: #d9bda0;
+        border-radius: 5px;
+        perspective: 1000px;
+        overflow: hidden;
+        transition: background 0.3s ease;
+    }
+    /* Envelope back */
+    
+    .envelope-back {
+        position: absolute;
+        inset: 0;
+        background: #cda986;
+        border-radius: 5px;
+        z-index: 1;
+    }
+    /* ==============================
+   LETTER
+================================ */
+    
+    .letter {
+        position: absolute;
+        width: 94%;
+        height: 350px;
+        left: 3%;
+        bottom: 10px;
+        padding: 22px;
+        box-sizing: border-box;
+        background: #fffdf7;
+        border: 1px solid #e8d6b9;
+        border-radius: 6px;
+        text-align: left;
+        z-index: 2;
+        /* Keep letter inside the closed envelope */
+        transform: translateY(130px);
+        transition: transform 1s ease;
+        box-shadow: 0 5px 20px rgba(75, 48, 25, 0.12);
+    }
+    
+    .letter-small {
+        display: block;
+        color: #a77b43;
+        font-size: 10px;
+        letter-spacing: 2px;
+        margin-bottom: 14px;
+    }
+    
+    .letter h3 {
+        font-family: Georgia, serif;
+        color: #513725;
+        font-size: 26px;
+        margin-bottom: 12px;
+    }
+    
+    .letter-message {
+        color: #77675a;
+        font-size: 13px;
+        line-height: 1.7;
+        margin-bottom: 18px;
+    }
+    /* ==============================
+   AUTHOR DETAILS
+================================ */
+    
+    .author-details {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 11px;
+        padding: 14px 0;
+        border-top: 1px solid #eadcc9;
+        border-bottom: 1px solid #eadcc9;
+    }
+    
+    .author-details h4 {
+        font-family: Georgia, serif;
+        color: #493326;
+        font-size: 19px;
+        margin: 0;
+    }
+    
+    .author-role {
+        color: #a17b50;
+        font-size: 11px;
+        margin-bottom: 5px;
+    }
+    
+    .author-details a {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #665344;
+        font-size: 13px;
+        text-decoration: none;
+        transition: color 0.3s ease;
+        overflow-wrap: anywhere;
+    }
+    
+    .author-details a span {
+        color: #a77b43;
+        font-size: 17px;
+        min-width: 18px;
+    }
+    
+    .author-details a:hover {
+        color: #b17d3e;
+    }
+    
+    .letter-closing {
+        color: #78695e;
+        font-family: Georgia, serif;
+        font-size: 12px;
+        line-height: 1.7;
+        margin-top: 15px;
+    }
+    
+    .letter-closing strong {
+        color: #493326;
+    }
+    /* ==============================
+   ENVELOPE FRONT
+================================ */
+    
+    .envelope-front {
+        position: absolute;
+        inset: 0;
+        background: #d8b99a;
+        clip-path: polygon( 0 0, 50% 65%, 100% 0, 100% 100%, 0 100%);
+        border-radius: 5px;
+        z-index: 4;
+    }
+    /* ==============================
+   ENVELOPE FLAP
+================================ */
+    
+    .envelope-flap {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 140px;
+        background: #c7a27e;
+        clip-path: polygon( 0 0, 100% 0, 50% 100%);
+        transform-origin: top;
+        transition: transform 0.8s ease;
+        z-index: 5;
+    }
+    /* ==============================
+   ENVELOPE SEAL
+================================ */
+    
+    .envelope-seal {
+        position: absolute;
+        top: 105px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 43px;
+        height: 43px;
+        border: none;
+        border-radius: 50%;
+        background: #965b48;
+        color: #f9e8ce;
+        font-size: 22px;
+        cursor: pointer;
+        z-index: 6;
+        transition: 0.3s ease;
+    }
+    
+    .envelope-seal:hover {
+        background: #774332;
+        transform: translateX(-50%) scale(1.1);
+    }
+    /* ==============================
+   OPEN ANIMATION
+================================ */
+    
+    .envelope-wrapper.opened .envelope {
+        overflow: visible;
+    }
+    
+    .envelope-wrapper.opened .letter {
+        transform: translateY(-190px);
+        z-index: 7;
+    }
+    
+    .envelope-wrapper.opened .envelope-flap {
+        transform: rotateX(180deg);
+        z-index: 1;
+    }
+    
+    .envelope-wrapper.opened .envelope-seal {
+        opacity: 0;
+        pointer-events: none;
+    }
+    /* ==============================
+   OPEN / CLOSE BUTTONS
+================================ */
+    
+    .open-letter-trigger,
+    .close-letter-trigger {
+        border: none;
+        background: transparent;
+        color: #8e6843;
+        cursor: pointer;
+        font-family: inherit;
+        font-size: 14px;
+        letter-spacing: 1px;
+    }
+    
+    .open-letter-trigger {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        margin-top: 30px;
+    }
+    
+    .arrow-down {
+        font-size: 25px;
+        animation: arrowMove 1.2s infinite ease-in-out;
+    }
+    
+    .close-letter-trigger {
+        margin-top: 25px;
+    }
+    
+    @keyframes arrowMove {
+        0%,
+        100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(7px);
+        }
+    }
+    /* ==============================
+   RESPONSIVE
+================================ */
+    
+    @media (max-width: 600px) {
+        .contact-section {
+            padding: 70px 15px 120px;
+        }
+        .contact-heading {
+            margin-bottom: 30px;
+        }
+        .contact-heading h2 {
+            font-size: 28px;
+        }
+        .contact-heading p {
+            font-size: 13px;
+        }
+        .envelope-wrapper {
+            padding-top: 220px;
+        }
+        .envelope {
+            width: 340px;
+            height: 230px;
+            max-width: 90vw;
+        }
+        .letter {
+            width: 94%;
+            left: 3%;
+            height: 420px;
+            padding: 22px 18px;
+        }
+        .letter h3 {
+            font-size: 21px;
+        }
+        .letter-message {
+            font-size: 12px;
+        }
+        .author-details h4 {
+            font-size: 15px;
+        }
+        .author-details a {
+            font-size: 11px;
+        }
+        .envelope-flap {
+            height: 120px;
+        }
+        .envelope-seal {
+            top: 88px;
+        }
+        .envelope-wrapper.opened .letter {
+            transform: translateY(-140px);
+        }
+        .close-letter-trigger {
+            margin-top: 25px;
+        }
+    }
+    /* FINAL LETTER ADJUSTMENTS */
+    
+    .letter {
+        height: 420px;
+        padding: 28px 30px 24px;
+        display: flex;
+        flex-direction: column;
+        box-sizing: border-box;
+    }
+    
+    .letter-small {
+        margin-bottom: 12px;
+    }
+    
+    .letter h3 {
+        margin: 0 0 12px;
+    }
+    
+    .letter-message {
+        line-height: 1.7;
+        margin-bottom: 16px;
+    }
+    
+    .author-details {
+        gap: 10px;
+        padding: 13px 0;
+    }
+    
+    .letter-closing {
+        margin-top: 14px;
+        margin-bottom: 0;
+        line-height: 1.6;
+        flex-shrink: 0;
+    }

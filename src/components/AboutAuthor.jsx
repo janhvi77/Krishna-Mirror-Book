@@ -1,12 +1,7 @@
 import './AboutAuthor.css'; function AboutAuthor() { return (
 <section className="author-section" id="about-author">
 
-    <div className="author-topline">
-        <span>THE CREATIVE MIND</span>
-        <span className="author-line"></span>
-        <span>KRISHNA'S MIRROR</span>
-    </div>
-
+   
     <div className="author-container">
 
         <div className="author-content">
@@ -46,7 +41,7 @@ import './AboutAuthor.css'; function AboutAuthor() { return (
         <div className="author-visual">
 
             <div className="author-image-frame">
-                <img src="/Authorimg.png"
+                <img src="/Author.png"
                  alt="Ar. Pooja Baraskar Pokale, author of Krishna's Mirror" />
             </div>
 
