@@ -5,8 +5,8 @@ const Navbar = () => {
     return (
         <div className="navbar_container">
 
-            {/* FIXED NAVBAR CONTENT */}
-          
+            <div className="navbar_content">
+
                 {/* LOGO */}
                 <a href="/" className="logo">
                     <span>🦚</span>
@@ -41,7 +41,8 @@ const Navbar = () => {
                     </a>
                 </div>
 
-           
+            </div>
+
         </div>
     );
 };

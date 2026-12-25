@@ -32,29 +32,51 @@ h1, h2, h3 {
    NAVBAR
 ========================= */
 
-.navbar_container {
-  height: 110px;
-  width: 100%;
-  padding: 0 35px;
-  top:0px;
-   position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: space-evenly;
-  gap: 15px;
 
-      background: linear-gradient(
+/* OUTER NAVBAR BACKGROUND */
+
+.navbar_container {
+    width: 100%;
+    height: 110px;
+
+    background: linear-gradient(
         90deg,
-        rgba(0, 59, 80, 0.95) 0%,
-        rgba(23, 75, 90, 0.85) 35%,
-        rgba(120, 136, 116, 0.65) 80%,
-        rgba(200, 213, 184, 0.60) 100%
+        #244F5A 0%,
+        #596863 50%,
+        #8F7459 100%
     );
 
-    
+    position: relative;
     z-index: 5;
-
 }
+
+
+/* FIXED NAVBAR CONTENT */
+
+.navbar_content {
+    height: 110px;
+    width: 100%;
+    padding: 0 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    z-index: 100;
+    pointer-events: none;
+}
+
+/* Allow interaction with navbar elements */
+
+.navbar_content > * {
+    pointer-events: auto;
+}
+
 
 
 /* LOGO */
