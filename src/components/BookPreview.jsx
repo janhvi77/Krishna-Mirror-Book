@@ -40,7 +40,7 @@ function BookPreview() {
       <div className="preview-footer">
         <p>Curious to explore the complete story?</p>
         <a href="#order" className="preview-btn">
-          Explore the Book →
+          Buy Book →
         </a>
       </div>
 

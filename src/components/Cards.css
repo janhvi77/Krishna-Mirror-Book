@@ -168,7 +168,7 @@
 
 .cards-heading span {
     color: #C08035;
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 800;
     letter-spacing: 3px;
 }
@@ -176,14 +176,14 @@
 .cards-heading h2 {
     font-family: 'Baloo 2', sans-serif;
     font-size: clamp(34px, 4vw, 46px);
-    font-weight: 800;
+    font-weight: 950;
     color: #063B50;
     margin: 12px 0;
 }
 
 .cards-heading p {
     font-family: 'Nunito Sans', sans-serif;
-    font-size: 17px;
+    font-size: 19px;
     color: #75543B;
     line-height: 1.7;
 }

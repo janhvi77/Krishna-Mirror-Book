@@ -2,50 +2,75 @@ import React, { useRef, useState, useEffect } from "react";
 import "./MusicPlayer.css";
 
 function MusicPlayer() {
-  const audioRef = useRef(null);
-  const [playing, setPlaying] = useState(false);
-  const [muted, setMuted] = useState(false);
+const audioRef = useRef(null);
 
-  // Attempt autoplay when website opens
-  useEffect(() => {
-    const audio = audioRef.current;
+const [muted, setMuted] = useState(false);
+const [playing, setPlaying] = useState(false);
 
-    audio.play()
-      .then(() => {
-        setPlaying(true);
-      })
-      .catch(() => {
-        console.log("Autoplay blocked. User interaction required.");
-      });
-  }, []);
+useEffect(() => {
+const audio = audioRef.current;
 
-  // Mute or unmute music
-  const toggleMute = () => {
-    const newMuted = !muted;
+audio.volume = 0.4;
 
-    setMuted(newMuted);
-    audioRef.current.muted = newMuted;
-  };
+const handlePlay = () => setPlaying(true);
+const handlePause = () => setPlaying(false);
 
-  return (
-    <div className="music-player">
+audio.addEventListener("play", handlePlay);
+audio.addEventListener("pause", handlePause);
 
-      <audio
-        ref={audioRef}
-        src="/bansuri.mp3"
-        loop
-      />
+// Attempt automatic playback
+audio.play().catch(() => {
+  console.log("Autoplay blocked. Waiting for user interaction.");
+});
 
-      <button
-        className="music-control"
-        onClick={toggleMute}
-        aria-label={muted ? "Unmute music" : "Mute music"}
-      >
-        {muted ? "🔇 Music Off" : "🎵 Music On"}
-      </button>
+return () => {
+  audio.removeEventListener("play", handlePlay);
+  audio.removeEventListener("pause", handlePause);
+};
 
-    </div>
-  );
+
+}, []);
+
+const toggleMusic = async () => {
+const audio = audioRef.current;
+
+if (playing && !muted) {
+  audio.muted = true;
+  setMuted(true);
+} else {
+  audio.muted = false;
+  setMuted(false);
+
+  if (audio.paused) {
+    try {
+      await audio.play();
+    } catch (error) {
+      console.log("Unable to play music:", error);
+    }
+  }
+}
+
+
+};
+
+return (
+<div className="music-player">
+<audio      ref={audioRef}      src="/krishana_soft_flute.mp3"      loop      preload="auto"    />
+
+
+  <button
+    onClick={toggleMusic}
+    className="music-btn"
+    aria-label={
+      playing && !muted ? "Mute music" : "Play music"
+    }
+  >
+    {playing && !muted ? "🔇 Mute" : "🎵 Play Music"}
+  </button>
+</div>
+
+
+);
 }
 
 export default MusicPlayer;

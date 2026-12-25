@@ -1,4 +1,3 @@
-
 /* MAIN NAVBAR */
 
 
@@ -8,7 +7,6 @@
     position: relative;
     width: 100%;
     height: 110px;
-
     background: #003B50;
 }
 
@@ -19,26 +17,15 @@
     position: fixed;
     top: 0;
     left: 0;
-
     width: 100%;
     height: 110px;
     padding: 0 35px;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 20px;
-
     z-index: 1000;
-
-    background:
-        linear-gradient(
-            90deg,
-            rgba(0, 59, 80, 0.90),
-            rgba(0, 59, 80, 0.25)
-        ),
-        url('/hero-background.jpg');
-
+    background: linear-gradient( 90deg, rgba(0, 59, 80, 0.90), rgba(0, 59, 80, 0.25)), url('/hero-background.jpg');
     background-size: cover;
     background-position: center;
 }
@@ -49,7 +36,6 @@
 .logo {
     color: #fff8e8;
     text-decoration: none;
-
     text-shadow: 0 2px 5px rgba(0, 0, 0, 0.65);
 }
 
@@ -62,208 +48,175 @@
 }
 
 .logo span {
-  font-size: 40px;
+    font-size: 40px;
 }
-
 
 
 /* BASURI */
 
 .basuri-container {
-  position: relative;
-  height: 140px;
-  flex: 1;
-  max-width: 900px;
-  min-width: 0;
-  margin-top: 20px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+    position: relative;
+    height: 140px;
+    flex: 1;
+    max-width: 900px;
+    min-width: 0;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
-
 
 .basuri-image {
     width: 100%;
     height: 100%;
-
     object-fit: fill;
     object-position: center;
-
     position: absolute;
     z-index: 1;
-
     pointer-events: none;
-
     /* Remove the dark blending effect */
     mix-blend-mode: normal;
 }
 
 
-
 /* NAVIGATION LINKS ON BASURI */
 
 .nav-links {
-  position: absolute;
-  z-index: 2;
-
-  /* Place links over the central flute area */
-  left: 24%;
-  width: 65%;
-
-  /* Align text vertically with the flute */
-  top: 33%;
-  transform: translateY(-50%);
-
-  display: flex;
-  align-items: center;
-  justify-content: space-evenly;
-
-  list-style: none;
-  padding: 0;
-  margin: 0;
+    position: absolute;
+    z-index: 2;
+    /* Place links over the central flute area */
+    left: 24%;
+    width: 65%;
+    /* Align text vertically with the flute */
+    top: 33%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 .nav-links li {
-  white-space: nowrap;
+    white-space: nowrap;
 }
 
 .nav-links a {
-  display: inline-block;
-
-  color: #fff8e8;
-  text-decoration: none;
-
-  font-family: Georgia, serif;
-  font-size: 16px;
-  font-weight: bold;
-
-  text-shadow: 0 1px 4px #613000;
-
-  transition: 0.3s ease;
+    display: inline-block;
+    color: #fff8e8;
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: bold;
+    text-shadow: 0 1px 4px #613000;
+    transition: 0.3s ease;
 }
 
 .nav-links a:hover {
-  color: #fff1a8;
-  transform: translateY(-3px);
+    color: #fff1a8;
+    transform: translateY(-3px);
 }
 
 
 /* ORDER NOW BUTTON */
 
 .auth-buttons {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
 }
 
 .auth-buttons a {
-  text-decoration: none;
-  font-family: Georgia, serif;
-  font-weight: bold;
-
-  padding: 12px 19px;
-  border-radius: 30px;
-
-  transition: 0.3s ease;
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    padding: 12px 19px;
+    border-radius: 30px;
+    transition: 0.3s ease;
 }
 
-/* Order Now button */
 
+/* Order Now button */
 
 .sign-up {
     color: #fff8e8;
     background: #003B50;
     border: 2px solid #D99A36;
-
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
 }
 
 .auth-buttons a:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 4px 12px #8a5b2440;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px #8a5b2440;
 }
 
 
 /* RESPONSIVE - TABLET */
 
 @media (max-width: 1100px) {
-
-  .navbar {
-    padding: 0 15px;
-    gap: 8px;
-  }
-
-  .logo {
-    min-width: 155px;
-  }
-
-  .logo h2 {
-    font-size: 18px;
-  }
-
-  .basuri-container {
-    height: 95px;
-  }
-
-  .basuri-image {
-    height: 110px;
-  }
-
-  .nav-links {
-    left: 24%;
-    width: 65%;
-    top: 50%;
-  }
-
-  .nav-links a {
-    font-size: 13px;
-  }
-
-  .auth-buttons a {
-    padding: 10px 12px;
-    font-size: 13px;
-  }
+    .navbar {
+        padding: 0 15px;
+        gap: 8px;
+    }
+    .logo {
+        min-width: 155px;
+    }
+    .logo h2 {
+        font-size: 18px;
+    }
+    .basuri-container {
+        height: 95px;
+    }
+    .basuri-image {
+        height: 110px;
+    }
+    .nav-links {
+        left: 24%;
+        width: 65%;
+        top: 50%;
+    }
+    .nav-links a {
+        font-size: 13px;
+    }
+    .auth-buttons a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
 }
 
 
 /* RESPONSIVE - MOBILE */
 
 @media (max-width: 750px) {
-
-  .navbar {
-    min-height: 145px;
-    height: auto;
-    flex-wrap: wrap;
-    padding: 10px 15px;
-  }
-
-  .logo {
-    order: 1;
-  }
-
-  .auth-buttons {
-    order: 2;
-  }
-
-  .basuri-container {
-    order: 3;
-    flex: 0 0 100%;
-    max-width: 100%;
-    height: 65px;
-  }
-
-  .basuri-image {
-    height: 95px;
-  }
-
-  .nav-links {
-    left: 24%;
-    width: 65%;
-    top: 50%;
-  }
-
-  .nav-links a {
-    font-size: 11px;
-  }
+    .navbar {
+        min-height: 145px;
+        height: auto;
+        flex-wrap: wrap;
+        padding: 10px 15px;
+    }
+    .logo {
+        order: 1;
+    }
+    .auth-buttons {
+        order: 2;
+    }
+    .basuri-container {
+        order: 3;
+        flex: 0 0 100%;
+        max-width: 100%;
+        height: 65px;
+    }
+    .basuri-image {
+        height: 95px;
+    }
+    .nav-links {
+        left: 24%;
+        width: 65%;
+        top: 50%;
+    }
+    .nav-links a {
+        font-size: 11px;
+    }
 }

@@ -11,6 +11,7 @@ import StoryJourney from "./components/StoryJourney";
 import AboutAuthor from "./components/AboutAuthor";
 import OrderNow from "./components/OrderNow";
 import MusicPlayer from "./components/MusicPlayer";
+import Contact from "./components/Contact/Contact";
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
       <BookPreview />
       <StoryJourney />
       <AboutAuthor />
+<Contact/>
       <OrderNow />
       <MusicPlayer />
     </div>
