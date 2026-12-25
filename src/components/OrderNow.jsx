@@ -272,7 +272,7 @@ const handleSubmit = async (e) => {
 
   return (
 
-    <section className="order-section">
+    <section className="order-section" id="order">
 
       {/* =========================
           HERO SECTION
@@ -310,7 +310,7 @@ const handleSubmit = async (e) => {
             className="order-cta"
             onClick={scrollToForm}
           >
-            🛒 Order Your Copy →
+            🛒 Order Your Book →
           </button>
 
         </div>
