@@ -19,6 +19,8 @@ body {
   font-family: 'Comic Neue', cursive;
   background: var(--cream);
   color: var(--dark-brown);
+  animation: smooth;
+ 
 }
 
 h1, h2, h3 {
@@ -179,7 +181,7 @@ h1, h2, h3 {
 ========================= */
 
 .hero {
-  min-height: 550px;
+  min-height: calc(100vh - 110px);;
   width: 100%;
 
   display: flex;
@@ -229,19 +231,127 @@ h1, h2, h3 {
   color: var(--gold);
 }
 
+
+/* =========================
+   HERO DESCRIPTION
+========================= */
+
 .hero-description {
-  font-size: 17px;
-  max-width: 450px;
-  margin: 20px 0 30px;
-  line-height: 1.6;
+    font-family: 'Comic Neue', cursive;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.8;
+
+    color: #fff8e8;
+
+    max-width: 520px;
+    margin: 22px 0 35px;
+
+    letter-spacing: 0.4px;
+
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+
+    padding-left: 16px;
+   
 }
 
 
-/* HERO BUTTONS */
+/* =========================
+   EXPLORE BUTTON
+========================= */
 
-.hero-buttons {
-  display: flex;
-  gap: 15px;
+.explore-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 15px 32px;
+
+    background: linear-gradient(
+        135deg,
+        #FFE3A6,
+        #D99A36,
+        #B87924
+    );
+
+    color: #302019;
+
+    font-family: 'Baloo 2', cursive;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+
+    text-decoration: none;
+
+    border: 2px solid #FFE3A6;
+    border-radius: 35px;
+
+    box-shadow:
+        0 6px 18px rgba(217, 154, 54, 0.35),
+        inset 0 2px 4px rgba(255, 255, 255, 0.5);
+
+    transition: all 0.35s ease;
+}
+
+
+/* BUTTON ARROW */
+
+.btn-arrow {
+    font-size: 23px;
+    transition: transform 0.3s ease;
+}
+
+
+/* BUTTON HOVER */
+
+.explore-btn:hover {
+    transform: translateY(-5px) scale(1.03);
+
+    background: linear-gradient(
+        135deg,
+        #FFF1C9,
+        #F3C66D,
+        #D99A36
+    );
+
+    box-shadow:
+        0 10px 28px rgba(217, 154, 54, 0.55);
+}
+
+.explore-btn:hover .btn-arrow {
+    transform: translateX(6px);
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+.explore-btn:focus-visible {
+    outline: 3px solid #FFF3E4;
+    outline-offset: 5px;
+}
+
+
+/* =========================
+   MOBILE ADJUSTMENTS
+========================= */
+
+@media (max-width: 750px) {
+
+    .hero-description {
+        font-size: 16px;
+        line-height: 1.7;
+
+        padding-left: 0;
+        border-left: none;
+
+        margin: 20px auto 28px;
+    }
+
+    .explore-btn {
+        font-size: 16px;
+        padding: 12px 25px;
+    }
 }
 
 .primary-btn,
