@@ -6,7 +6,7 @@ const Hero = () => {
         <section className="hero">
 
             {/* LEFT SIDE - CONTENT */}
-            <div className="hero-content">
+            <div className="hero-con">
 
                 <h1>
                     Discover the Wisdom
