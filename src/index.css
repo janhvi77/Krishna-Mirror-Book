@@ -32,11 +32,12 @@ h1, h2, h3 {
    NAVBAR
 ========================= */
 
-.navbar {
+.navbar_container {
   height: 110px;
   width: 100%;
   padding: 0 35px;
-
+  top:0px;
+   position: relative;
   display: flex;
   align-items: center;
   justify-content: space-evenly;
@@ -50,7 +51,7 @@ h1, h2, h3 {
         rgba(200, 213, 184, 0.60) 100%
     );
 
-    position: relative;
+    
     z-index: 5;
 
 }

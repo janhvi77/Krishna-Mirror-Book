@@ -1,57 +1,48 @@
 
 import React from "react";
-// import "./Navbar.css";
 
 const Navbar = () => {
     return (
-        <nav className="navbar">
+        <div className="navbar_container">
 
-            {/* LOGO */}
-            <a href="/" className="logo">
-                <span>🦚</span>
-                <h2>
-                    Krishna's
-                    <br />
-                    Mirror
-                </h2>
-            </a>
-
-            {/* BASURI IMAGE */}
-            <div className="basuri-container">
-                <img
-                    src="public/basuri.png"
-                    alt="Golden Basuri"
-                    className="basuri-image"
-                />
-            </div>
-
-            {/* NAVIGATION LINKS */}
-            <ul className="nav-links">
-                <li>
-                    <a href="#about-book">About Book</a>
-                </li>
-
-                <li>
-                    <a href="#about-author">About Author</a>
-                </li>
-
-                <li>
-                    <a href="#shop">Shop</a>
-                </li>
-
-                <li>
-                    <a href="#contact">Contact</a>
-                </li>
-            </ul>
-
-            {/* ORDER NOW BUTTON */}
-            <div className="auth-buttons">
-                <a href="#shop" className="sign-up">
-                    Order Now
+            {/* FIXED NAVBAR CONTENT */}
+          
+                {/* LOGO */}
+                <a href="/" className="logo">
+                    <span>🦚</span>
+                    <h2>
+                        Krishna's
+                        <br />
+                        Mirror
+                    </h2>
                 </a>
-            </div>
 
-        </nav>
+                {/* BASURI IMAGE */}
+                <div className="basuri-container">
+                    <img
+                        src="/basuri.png"
+                        alt="Golden Basuri"
+                        className="basuri-image"
+                    />
+                </div>
+
+                {/* NAVIGATION LINKS */}
+                <ul className="nav-links">
+                    <li><a href="#about-book">About Book</a></li>
+                    <li><a href="#about-author">About Author</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                {/* ORDER NOW */}
+                <div className="auth-buttons">
+                    <a href="#shop" className="sign-up">
+                        Order Now
+                    </a>
+                </div>
+
+           
+        </div>
     );
 };
 
