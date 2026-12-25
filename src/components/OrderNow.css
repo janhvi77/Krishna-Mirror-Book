@@ -526,6 +526,15 @@
   margin: 20px auto 0;
   padding: 13px 25px;
 }
+/* FORM VALIDATION ERROR MESSAGES */
+
+.error-text {
+  color: #dc2626;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 5px;
+  display: block;
+}
 
 /* =========================
    CONFIRMATION MESSAGE
