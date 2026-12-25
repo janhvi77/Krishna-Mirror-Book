@@ -11,8 +11,13 @@ function Cards() {
   description: 'Recognise your feelings, understand your reactions and learn healthy ways to handle teasing and difficult emotions with Krishna’s guidance.',
   image: '/understand.png'
 },
-
-   
+    {
+  number: '02',
+  label: 'LEARN',
+  title: 'Learn Through Krishna’s Wisdom',
+  description: 'Discover lessons from the Bhagavad Gita about kindness, courage, patience and self-control.',
+  image: '/learn.png'
+},
     {
   number: '03',
   label: 'GROW',
