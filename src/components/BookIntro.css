@@ -1,0 +1,144 @@
+/* BOOK INTRO SECTION */
+
+.book-intro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+    padding: 100px 9%;
+    background: #F4DFC3;
+}
+
+
+/* BOOK IMAGE */
+
+.book-intro-image {
+    width: 45%;
+    max-width: 430px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.book-intro-image img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    object-fit: contain;
+    border-radius: 20px;
+    filter: drop-shadow(0 20px 25px rgba(48, 32, 25, 0.22));
+    transition: transform 0.4s ease;
+}
+
+.book-intro-image img:hover {
+    transform: translateY(-8px) rotate(-2deg);
+}
+
+
+/* CONTENT */
+
+.book-intro-content {
+    flex: 1;
+    max-width: 550px;
+}
+
+.intro-label {
+    color: #A66A24;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.book-intro-content h2 {
+    font-family: 'Baloo 2', sans-serif;
+    font-size: clamp(36px, 4vw, 48px);
+    font-weight: 800;
+    line-height: 1.2;
+    color: #063B50;
+    margin: 18px 0;
+}
+
+.book-intro-content h2 span {
+    display: block;
+    color: #B77929;
+}
+
+.book-intro-content p {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.8;
+    color: #513C30;
+    margin-bottom: 25px;
+}
+
+
+/* BENEFITS */
+
+.book-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 25px 0 32px;
+}
+
+.book-benefits div {
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #063B50;
+}
+
+
+/* BUTTON */
+
+.book-intro-btn {
+    display: inline-block;
+    background: #063B50;
+    color: #FFF4E3;
+    padding: 15px 30px;
+    border-radius: 35px;
+    text-decoration: none;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    transition: all 0.3s ease;
+}
+
+.book-intro-btn:hover {
+    background: #E6A23C;
+    color: #063B50;
+    transform: translateY(-4px);
+}
+
+
+/* TABLET */
+
+@media (max-width: 850px) {
+    .book-intro {
+        gap: 40px;
+        padding: 75px 6%;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .book-intro {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 7%;
+        gap: 40px;
+    }
+    .book-intro-image {
+        width: 85%;
+    }
+    .book-intro-content h2 {
+        font-size: 36px;
+    }
+    .book-benefits {
+        align-items: center;
+    }
+}

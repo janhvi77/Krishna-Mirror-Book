@@ -1,0 +1,272 @@
+/* MAIN SECTION */
+
+.story-journey {
+    background: #F4DFC3;
+    padding: 90px 7%;
+    overflow: hidden;
+}
+
+
+/* SECTION HEADING */
+
+.journey-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 75px;
+}
+
+.journey-eyebrow {
+    display: inline-block;
+    color: #A4773E;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    margin-bottom: 16px;
+}
+
+.journey-heading h2 {
+    font-family: 'Baloo 2', sans-serif;
+    color: #063B50;
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.journey-heading h2 span {
+    color: #B47B32;
+}
+
+.journey-heading>p {
+    font-family: 'Nunito Sans', sans-serif;
+    color: #75543B;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* THREE-CARD LAYOUT */
+
+.journey-track {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    position: relative;
+}
+
+
+/* CONNECTING LINE */
+
+.journey-line {
+    position: absolute;
+    top: -38px;
+    left: 16%;
+    width: 68%;
+    border-top: 2px dashed #C69A5B;
+}
+
+
+/* EACH STEP */
+
+.journey-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+
+/* NUMBER CIRCLE */
+
+.journey-marker {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: #063B50;
+    color: #FFC66D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Baloo 2', sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    border: 5px solid #F4DFC3;
+    box-shadow: 0 4px 12px rgba(6, 59, 80, 0.15);
+    margin-bottom: 20px;
+}
+
+
+/* CARDS */
+
+.journey-card {
+    width: 100%;
+    min-height: 355px;
+    height: 100%;
+    box-sizing: border-box;
+    background: #FFFAF1;
+    border: 1px solid #D9AD70;
+    border-radius: 22px;
+    padding: 30px 25px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 25px rgba(90, 61, 30, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.journey-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 30px rgba(90, 61, 30, 0.14);
+}
+
+
+/* CARD TEXT */
+
+.journey-label {
+    color: #A4773E;
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    margin-bottom: 16px;
+}
+
+.journey-card h3 {
+    font-family: 'Baloo 2', sans-serif;
+    color: #063B50;
+    font-size: 25px;
+    line-height: 1.25;
+    margin: 0 0 18px;
+}
+
+.journey-card>p {
+    font-family: 'Nunito Sans', sans-serif;
+    color: #75543B;
+    font-size: 15px;
+    line-height: 1.75;
+    margin: 0;
+}
+
+
+/* KRISHNA'S MESSAGE */
+
+.gita-lesson {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid #E5C99F;
+}
+
+.gita-lesson span {
+    display: block;
+    color: #A4773E;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin-bottom: 7px;
+}
+
+.gita-lesson p {
+    font-family: 'Nunito Sans', sans-serif;
+    color: #063B50;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.5;
+    margin: 0;
+}
+
+
+/* KEYWORD TAGS */
+
+.journey-keywords {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 22px;
+}
+
+.journey-keywords span {
+    display: inline-flex;
+    background: #F4DFC3;
+    color: #75543B;
+    padding: 7px 11px;
+    border-radius: 20px;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+
+/* BOTTOM MESSAGE */
+
+.journey-message {
+    text-align: center;
+    margin: 65px auto 0;
+}
+
+.message-symbol {
+    color: #B47B32;
+    font-size: 25px;
+}
+
+.journey-message p {
+    font-family: 'Baloo 2', sans-serif;
+    color: #063B50;
+    font-size: 23px;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.message-caption {
+    color: #A4773E;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .journey-track {
+        grid-template-columns: 1fr;
+        max-width: 550px;
+        gap: 30px;
+    }
+    .journey-line {
+        display: none;
+    }
+    .journey-card {
+        min-height: 0;
+    }
+    .journey-keywords {
+        margin-top: 25px;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+    .story-journey {
+        padding: 65px 5%;
+    }
+    .journey-heading {
+        margin-bottom: 45px;
+    }
+    .journey-heading h2 {
+        font-size: 32px;
+    }
+    .journey-heading>p {
+        font-size: 15px;
+    }
+    .journey-card {
+        padding: 25px 20px;
+    }
+    .journey-card h3 {
+        font-size: 22px;
+    }
+    .journey-message p {
+        font-size: 19px;
+    }
+}
