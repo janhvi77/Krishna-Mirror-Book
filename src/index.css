@@ -1,23 +1,427 @@
-@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Comic+Neue:wght@400;700&display=swap');
-body {
-    font-family: 'Comic Neue', cursive;
-    background-color: #fff3e4;
-}
 
-h1,
-h2,
-h3 {
-    font-family: 'Baloo 2', cursive;
-}
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Comic+Neue:wght@400;700&display=swap');
+
+/* GLOBAL */
 
 :root {
-    --cream: #FFF3E4;
-    --peach: #FFE8D0;
-    --beige: #F8DDB8;
-    --peacock-blue: #003B50;
-    --gold: #D99A36;
-    --dark-brown: #302019;
-    --light-brown: #75543B;
-    --border: #E8CBA5;
-    --green: #567C46;
+  --cream: #FFF3E4;
+  --peacock-blue: #003B50;
+  --gold: #D99A36;
+  --dark-brown: #302019;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Comic Neue', cursive;
+  background: var(--cream);
+  color: var(--dark-brown);
+}
+
+h1, h2, h3 {
+  font-family: 'Baloo 2', cursive;
+}
+
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  height: 110px;
+  width: 100%;
+  padding: 0 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 15px;
+
+      background: linear-gradient(
+        90deg,
+        rgba(0, 59, 80, 0.95) 0%,
+        rgba(23, 75, 90, 0.85) 35%,
+        rgba(120, 136, 116, 0.65) 80%,
+        rgba(200, 213, 184, 0.60) 100%
+    );
+
+    position: relative;
+    z-index: 5;
+
+}
+
+
+/* LOGO */
+
+.logo {
+  color: #fff8e8;
+  text-decoration: none;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.65);
+}
+
+.logo h2 {
+  margin: 0;
+  color: #fff8e8;
+  font-family: Georgia, serif;
+  font-size: 18px;
+  line-height: 19px;
+}
+
+.logo span {
+  font-size: 40px;
+}
+
+
+/* BASURI */
+
+.basuri-container {
+  position: relative;
+  height: 140px;
+  flex: 1;
+  max-width: 900px;
+  min-width: 0;
+  margin-top: 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.basuri-image {
+  position: absolute;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  pointer-events: none;
+}
+
+
+/* NAV LINKS */
+
+.nav-links {
+  position: absolute;
+  z-index: 2;
+  left: 30%;
+  width: 40%;
+  top: 40%;
+  transform: translateY(-50%);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links li {
+  white-space: nowrap;
+}
+
+.nav-links a {
+  display: inline-block;
+  color: #fff8e8;
+  text-decoration: none;
+
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-weight: bold;
+
+  text-shadow: 0 1px 4px #613000;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #fff1a8;
+  transform: translateY(-3px);
+}
+
+
+/* SIGN IN / SIGN UP */
+
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.auth-buttons a {
+  text-decoration: none;
+  font-family: Georgia, serif;
+  font-weight: bold;
+
+  padding: 12px 19px;
+  border: 2px solid var(--gold);
+  border-radius: 30px;
+
+  transition: 0.3s ease;
+}
+
+.sign-up {
+  color: #fff8e8;
+  background: var(--peacock-blue);
+}
+
+.auth-buttons a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px #8a5b2440;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+  min-height: 550px;
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 50px 6%;
+  gap: 30px;
+
+  /* Existing hero background */
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 59, 80, 0.90),
+      rgba(0, 59, 80, 0.25)
+    ),
+    url('/hero-background.jpg') center / cover;
+
+  overflow: hidden;
+}
+
+
+/* LEFT SIDE - TEXT */
+
+.hero-content {
+  width: 48%;
+  color: white;
+  z-index: 1;
+  position: relative;
+}
+
+.hero-subtitle {
+  color: var(--gold);
+  font-size: 14px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  color: #ffe3a6;
+}
+
+.hero-content h1 span {
+  display: block;
+  color: var(--gold);
+}
+
+.hero-description {
+  font-size: 17px;
+  max-width: 450px;
+  margin: 20px 0 30px;
+  line-height: 1.6;
+}
+
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 13px 25px;
+  border: 1px solid var(--gold);
+  border-radius: 30px;
+
+  font-family: 'Baloo 2', cursive;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+
+.primary-btn {
+  background: var(--peacock-blue);
+  color: white;
+}
+
+.secondary-btn {
+  background: #fff0dc;
+  color: var(--dark-brown);
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+  transform: translateY(-3px);
+}
+
+
+/* RIGHT SIDE - HERO IMAGE */
+
+.hero-image {
+  width: 52%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  position: relative;
+  z-index: 1;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  object-fit: contain;
+
+  /* Soft blending at image edges */
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 15%,
+    black 90%,
+    transparent 100%
+  );
+
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 15%,
+    black 90%,
+    transparent 100%
+  );
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1100px) {
+
+  .navbar {
+    padding: 0 15px;
+    gap: 8px;
+  }
+
+  .logo {
+    min-width: 155px;
+  }
+
+  .basuri-container {
+    height: 95px;
+  }
+
+  .basuri-image {
+    height: 110px;
+  }
+
+  .nav-links {
+    top: 50%;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .auth-buttons a {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-image {
+    width: 50%;
+  }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 750px) {
+
+  .navbar {
+    height: auto;
+    min-height: 145px;
+    flex-wrap: wrap;
+    padding: 10px 15px;
+  }
+
+  .logo {
+    order: 1;
+  }
+
+  .auth-buttons {
+    order: 2;
+  }
+
+  .basuri-container {
+    order: 3;
+    flex: 0 0 100%;
+    max-width: 100%;
+    height: 65px;
+  }
+
+  .basuri-image {
+    height: 95px;
+  }
+
+  .nav-links a {
+    font-size: 11px;
+  }
+
+  /* HERO MOBILE */
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 35px 20px;
+    gap: 25px;
+  }
+
+  .hero-content,
+  .hero-image {
+    width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: 32px;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-image img {
+    max-width: 400px;
+  }
 }

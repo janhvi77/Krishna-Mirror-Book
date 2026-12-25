@@ -1,14 +1,26 @@
+
 .hero {
     min-height: 550px;
-    background: linear-gradient( 90deg, rgba(5, 35, 65, 0.85), rgba(5, 35, 65, 0.15)), url('/hero-background.jpg');
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 59, 80, 0.90),
+            rgba(0, 59, 80, 0.25)
+        ),
+        url('/hero-background.jpg');
+
     background-size: cover;
     background-position: center;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
+
     padding: 50px 6%;
     gap: 30px;
 }
+
 
 
 /* Left Content */

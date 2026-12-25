@@ -1,47 +1,43 @@
-import './Hero.css';
 
-function Hero() {
-  return (
-    <section className="hero">
+import React from "react";
+// import "./Hero.css";
 
-      <div className="hero-content">
+const Hero = () => {
+    return (
+        <section className="hero">
 
-        <p className="hero-subtitle">
-          A JOURNEY OF LOVE, WISDOM & DIVINITY
-        </p>
+            {/* LEFT SIDE - CONTENT */}
+            <div className="hero-content">
+                <h1>
+                    Discover the Wisdom
+                    <br />
+                    of Krishna's Mirror
+                </h1>
 
-        <h1>
-  Every Child Has a
-  <span>Little Krishna Within.</span>
-</h1>
+                <p>
+                    A beautiful journey of self-discovery,
+                    wisdom, and spiritual reflection.
+                    Explore timeless lessons and find
+                    inspiration for your everyday life.
+                </p>
 
-       <p className="hero-description">
-  A beautiful journey inspired by the Bhagavad Gita,
-  helping children discover confidence, courage
-  and self-belief.
-</p>
+                <div className="hero-buttons">
+                    <a href="#shop" className="explore-btn">
+                        Explore the Book
+                    </a>
+                </div>
+            </div>
 
-        <div className="hero-buttons">
-          <button className="primary-btn">
-            Discover the Story →
-          </button>
+            {/* RIGHT SIDE - IMAGE */}
+            <div className="hero-image">
+                <img
+                    // src="/hero-background.jpg"
+                    // alt="A boy looking into a mirror with Lord Krishna reflected"
+                />
+            </div>
 
-          <button className="secondary-btn">
-            Buy the Book
-          </button>
-        </div>
-
-      </div>
-
-      <div className="hero-image">
-        <img
-          src="/krishna-hero.png"
-          alt="Krishna storybook illustration"
-        />
-      </div>
-
-    </section>
-  );
-}
+        </section>
+    );
+};
 
 export default Hero;
