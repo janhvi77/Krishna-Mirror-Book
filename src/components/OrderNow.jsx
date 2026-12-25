@@ -233,7 +233,7 @@ function OrderNow() {
 
   return (
 
-    <section className="order-section">
+    <section className="order-section" id="order">
 
       {/* =========================
           HERO SECTION

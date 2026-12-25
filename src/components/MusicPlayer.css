@@ -1,0 +1,23 @@
+.music-player {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+}
+
+.music-control {
+    background: #fff7ec;
+    color: #704b35;
+    border: 1px solid #c9a45c;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 13px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    transition: 0.3s ease;
+}
+
+.music-control:hover {
+    background: #ead8b8;
+    transform: translateY(-3px);
+}

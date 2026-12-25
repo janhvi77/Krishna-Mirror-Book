@@ -10,6 +10,7 @@ import StoryJourney from "./components/StoryJourney";
 
 import AboutAuthor from "./components/AboutAuthor";
 import OrderNow from "./components/OrderNow";
+import MusicPlayer from "./components/MusicPlayer";
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
       <StoryJourney />
       <AboutAuthor />
       <OrderNow />
+      <MusicPlayer />
     </div>
   );
 
